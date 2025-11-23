@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3563773814399353591
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5264493460466651730}
+  - component: {fileID: 8114527973920143277}
+  m_Layer: 0
+  m_Name: TouchSequenceManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5264493460466651730
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3563773814399353591}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.23391178, z: -0, w: 0.97225785}
+  m_LocalPosition: {x: 0.2601006, y: 1.2159119, z: -0.38977987}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8114527973920143277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3563773814399353591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 810aca07e438c254f80da5e5cf386398, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetObjects:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  correctSound: {fileID: 8300000, guid: b750ae34590b974429f99dca037e7924, type: 3}
+  incorrectSound: {fileID: 8300000, guid: f0a763371423b3143811a40da38308e8, type: 3}
+  nextSceneName: B.1 1
+  touchedMaterial: {fileID: 2100000, guid: db2d8805b2695cc41adf06a423e6217a, type: 2}
+  errorMaterial: {fileID: 2100000, guid: 308c76d0f1a7539448fea64961eb153b, type: 2}

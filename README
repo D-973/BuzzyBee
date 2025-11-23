@@ -1,0 +1,77 @@
+# BUZZY BEE
+
+This project is a Virtual Reality educational game built using **Unity** and **Meta Quest 3s** hand tracking technology. The game is designed for children ages 5–7 to practice recognizing and writing letters and numbers in an immersive 3D environment. Using natural hand movements, players interact directly with the learning objects without needing controllers.
+
+---
+
+## 🎮 Features
+
+### 🖐 Hand Tracking Interaction
+- Fully controller-less gameplay using Meta Quest 3 hand tracking.
+- Detects gestures such as pointing and writing.
+- Real-time movement tracking for smooth and intuitive interaction.
+
+### ✏ Writing Mechanics
+- Players write letters or numbers in 3D space.
+- Simple validation system that detects correct or incorrect writing strokes.
+- Visual and audio feedback to enhance learning.
+
+### 🗂 Level Selection
+- Dropdown selection system built with Unity UI.
+- Choose between letter-learning levels or number-learning levels.
+- Easy navigation designed for young users.
+
+### 📝 How to Play Guide
+- A dedicated **How to Play** scene including a narrated audio tutorial.
+- Clear instructions on how to use hand gestures for interaction.
+- Back button returns to the main menu.
+
+### 🔊 Audio Feedback
+- Audio cues for correct/incorrect answers.
+- Guidance narration in the tutorial scene.
+
+---
+
+## 🧩 Project Structure
+/Assets
+/Animation
+/Audio
+Audio Guide
+correct-6033
+wrong-buzzer-6268
+/Scripts
+MainMenuManager.cs
+HTPManager.cs
+BackgroundMusic.cs
+SequenceManager.cs
+TouchSequenceManager.cs
+TouchSequenceManager2.cs
+/Scenes
+MainMenu.unity
+HowToPlay.unity
+Level_Letters.unity
+Level_Numbers.unity
+/Prefabs
+UI
+MusicManager
+TouchSequenceManager
+UI_SF
+/Materials
+
+
+---
+
+## 🚀 How to Run the Project
+
+Clone the repository:
+#```bash
+   git clone https://github.com/yourusername/your-repo-name.git
+
+
+Open the project in Unity 2022 LTS or newer.
+
+Make sure the XR Interaction Toolkit and Meta Quest Support packages are installed.
+
+Connect a Meta Quest 3s headset.
+
+Press Play in Unity or build to the device.
